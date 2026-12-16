@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1360" viewBox="0 0 1200 1360" role="img" aria-labelledby="title description">
+<title id="title">От признаков до цены покупателя</title>
+<desc id="description">Две текстовые модели дают оценки A и B. Градиентный бустинг получает их взвешенную сумму и признаки диалога. CatBoost и RuBERT дополняют прогнозы для отдельных категорий. После проверки получается CSV.</desc>
+<defs><style>text{font-family:Arial,Helvetica,sans-serif;fill:#162f43}.b{font-weight:bold}.muted{fill:#455e73}.blue{fill:#1955af}.green{fill:#05694e}.brown{fill:#8c4907}.white{fill:#fff}.light{fill:#bdeedd}.mono{font-family:Menlo,Consolas,monospace}</style>
+<marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" viewBox="0 0 7 7"><path d="M0 0L7 3.5L0 7Z" fill="#546d88"/></marker></defs>
+  <rect x="1" y="1" width="1198" height="1358" rx="22" fill="#f8fafd" stroke="#dbe3ec" stroke-width="1.5"/>
+  <rect x="28" y="24" width="280" height="76" rx="14" fill="#fff" stroke="#bdcddd" stroke-width="1.5"/>
+  <path d="M52 45h39v26H73l-9 9v-9H52ZM60 54h23M60 62h14" stroke="#2153ae" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="107" y="58" font-size="23" class="b" text-anchor="start">Диалог</text>
+  <text x="107" y="84" font-size="19" class="muted" text-anchor="start">+ категория</text>
+  <path d="M308 62H364" stroke="#546d88" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <rect x="368" y="24" width="384" height="76" rx="14" fill="#132f46" stroke="none" stroke-width="1.5"/>
+  <text x="560" y="57" font-size="24" class="white b" text-anchor="middle">Поиск сумм у покупателя</text>
+  <text x="560" y="83" font-size="19" class="light" text-anchor="middle">числа · валюта · границы</text>
+  <path d="M752 62H811" stroke="#546d88" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <rect x="815" y="24" width="357" height="76" rx="14" fill="#fff" stroke="#bdcddd" stroke-width="1.5"/>
+  <text x="837" y="70" font-size="22" class="muted" text-anchor="start">«За</text>
+  <rect x="886" y="40" width="104" height="43" rx="9" fill="#dff6f0" stroke="none" stroke-width="1.5"/>
+  <text x="938" y="69.66" font-size="24" class="green b" text-anchor="middle">12,5к</text>
+  <text x="1003" y="70" font-size="22" class="muted" text-anchor="start">заберу?»</text>
+  <circle cx="46" cy="147" r="18" fill="#132f46"/>
+  <text x="46" y="153" font-size="18" class="white b" text-anchor="middle">1</text>
+  <text x="78" y="154" font-size="22" class="b" text-anchor="start">Признаки</text>
+  <path d="M560 100V147H211V181M560 147H989V181" stroke="#546d88" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="211" cy="147" r="4" fill="#546d88"/>
+  <path d="M211 147V184" stroke="#546d88" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <circle cx="600" cy="147" r="4" fill="#546d88"/>
+  <path d="M600 147V184" stroke="#546d88" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <circle cx="989" cy="147" r="4" fill="#546d88"/>
+  <path d="M989 147V184" stroke="#546d88" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <rect x="28" y="188" width="366" height="104" rx="14" fill="#fff" stroke="#bdcddd" stroke-width="1.5"/>
+  <rect x="53" y="249" width="7" height="12" rx="2" fill="#2153ae" stroke="none" stroke-width="1.5"/>
+  <rect x="63" y="226" width="7" height="35" rx="2" fill="#2153ae" stroke="none" stroke-width="1.5"/>
+  <rect x="73" y="241" width="7" height="20" rx="2" fill="#2153ae" stroke="none" stroke-width="1.5"/>
+  <rect x="83" y="214" width="7" height="47" rx="2" fill="#2153ae" stroke="none" stroke-width="1.5"/>
+  <rect x="93" y="232" width="7" height="29" rx="2" fill="#2153ae" stroke="none" stroke-width="1.5"/>
+  <text x="121" y="230" font-size="24" class="b" text-anchor="start">TF-IDF</text>
+  <text x="121" y="264" font-size="20" class="muted" text-anchor="start">слова · символы 2–4</text>
+  <rect x="417" y="188" width="366" height="104" rx="14" fill="#fff" stroke="#bdcddd" stroke-width="1.5"/>
+  <rect x="442" y="213" width="10" height="10" rx="2" fill="#ccdbf1" stroke="none" stroke-width="1.5"/>
+  <rect x="455" y="213" width="10" height="10" rx="2" fill="#2153ae" stroke="none" stroke-width="1.5"/>
+  <rect x="468" y="213" width="10" height="10" rx="2" fill="#ccdbf1" stroke="none" stroke-width="1.5"/>
+  <rect x="481" y="213" width="10" height="10" rx="2" fill="#2153ae" stroke="none" stroke-width="1.5"/>
+  <rect x="442" y="226" width="10" height="10" rx="2" fill="#ccdbf1" stroke="none" stroke-width="1.5"/>
+  <rect x="455" y="226" width="10" height="10" rx="2" fill="#ccdbf1" stroke="none" stroke-width="1.5"/>
+  <rect x="468" y="226" width="10" height="10" rx="2" fill="#2153ae" stroke="none" stroke-width="1.5"/>
+  <rect x="481" y="226" width="10" height="10" rx="2" fill="#ccdbf1" stroke="none" stroke-width="1.5"/>
+  <rect x="442" y="239" width="10" height="10" rx="2" fill="#ccdbf1" stroke="none" stroke-width="1.5"/>
+  <rect x="455" y="239" width="10" height="10" rx="2" fill="#2153ae" stroke="none" stroke-width="1.5"/>
+  <rect x="468" y="239" width="10" height="10" rx="2" fill="#2153ae" stroke="none" stroke-width="1.5"/>
+  <rect x="481" y="239" width="10" height="10" rx="2" fill="#ccdbf1" stroke="none" stroke-width="1.5"/>
+  <rect x="442" y="252" width="10" height="10" rx="2" fill="#2153ae" stroke="none" stroke-width="1.5"/>
+  <rect x="455" y="252" width="10" height="10" rx="2" fill="#ccdbf1" stroke="none" stroke-width="1.5"/>
+  <rect x="468" y="252" width="10" height="10" rx="2" fill="#ccdbf1" stroke="none" stroke-width="1.5"/>
+  <rect x="481" y="252" width="10" height="10" rx="2" fill="#ccdbf1" stroke="none" stroke-width="1.5"/>
+  <text x="510" y="230" font-size="24" class="b" text-anchor="start">Цена под маской</text>
+  <text x="510" y="264" font-size="20" class="muted" text-anchor="start">«за [₽] заберу»</text>
+  <rect x="806" y="188" width="366" height="104" rx="14" fill="#fff" stroke="#bdcddd" stroke-width="1.5"/>
+  <path d="M831 219 L880 219" fill="none" stroke="#2153ae" stroke-width="3"/>
+  <circle cx="865" cy="219" r="6" fill="#2153ae"/>
+  <path d="M831 237 L880 237" fill="none" stroke="#2153ae" stroke-width="3"/>
+  <circle cx="843" cy="237" r="6" fill="#2153ae"/>
+  <path d="M831 255 L880 255" fill="none" stroke="#2153ae" stroke-width="3"/>
+  <circle cx="856" cy="255" r="6" fill="#2153ae"/>
+  <text x="899" y="230" font-size="24" class="b" text-anchor="start">164 признака</text>
+  <text x="899" y="264" font-size="20" class="muted" text-anchor="start">сумма · торг · бюджет</text>
+  <circle cx="46" cy="340" r="18" fill="#132f46"/>
+  <text x="46" y="346" font-size="18" class="white b" text-anchor="middle">2</text>
+  <text x="78" y="347" font-size="22" class="b" text-anchor="start">Текст</text>
+  <path d="M211 292V365" stroke="#546d88" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <path d="M600 292V365" stroke="#546d88" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <rect x="28" y="369" width="366" height="95" rx="14" fill="#e9f2ff" stroke="#acc8ef" stroke-width="1.5"/>
+  <path d="M48 442h58M51 440v-50M53 433c33 0 11 -37 50 -37" stroke="#2153ae" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="121" y="409" font-size="23" class="blue b" text-anchor="start">Логистическая</text>
+  <text x="121" y="437" font-size="23" class="blue b" text-anchor="start">регрессия</text>
+  <rect x="313" y="393" width="58" height="46" rx="9" fill="#2153ae" stroke="none" stroke-width="1.5"/>
+  <text x="342" y="424.5" font-size="25" class="white b" text-anchor="middle">A</text>
+  <rect x="417" y="369" width="366" height="95" rx="14" fill="#e9f2ff" stroke="#acc8ef" stroke-width="1.5"/>
+  <path d="M437 442h58M440 440v-50M442 433c33 0 11 -37 50 -37" stroke="#2153ae" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="510" y="409" font-size="23" class="blue b" text-anchor="start">Логистическая</text>
+  <text x="510" y="437" font-size="23" class="blue b" text-anchor="start">регрессия</text>
+  <rect x="702" y="393" width="58" height="46" rx="9" fill="#2153ae" stroke="none" stroke-width="1.5"/>
+  <text x="731" y="424.5" font-size="25" class="white b" text-anchor="middle">B</text>
+  <path d="M211 464V497H400V523" stroke="#546d88" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <path d="M600 464V497H474V523" stroke="#546d88" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <rect x="117" y="527" width="590" height="60" rx="12" fill="#132f46" stroke="none" stroke-width="1.5"/>
+  <text x="412" y="565" font-size="24" class="white b" text-anchor="middle">Оценка текста   =   0,7 × A  +  0,3 × B</text>
+  <text x="989" y="390" font-size="21" class="muted" text-anchor="middle">Порядок реплик</text>
+  <text x="989" y="418" font-size="21" class="muted" text-anchor="middle">Сравнение сумм</text>
+  <text x="989" y="446" font-size="21" class="muted" text-anchor="middle">Слова рядом с ценой</text>
+  <path d="M989 292V335H830V555H866" stroke="#546d88" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <rect x="870" y="526" width="302" height="61" rx="12" fill="#fff" stroke="#bdcddd" stroke-width="1.5"/>
+  <rect x="889" y="541" width="12" height="31" rx="2" fill="#3666b4" stroke="none" stroke-width="1.5"/>
+  <rect x="904" y="541" width="12" height="31" rx="2" fill="#d0dff6" stroke="none" stroke-width="1.5"/>
+  <rect x="919" y="541" width="12" height="31" rx="2" fill="#7ea1d4" stroke="none" stroke-width="1.5"/>
+  <rect x="934" y="541" width="12" height="31" rx="2" fill="#acc5ee" stroke="none" stroke-width="1.5"/>
+  <rect x="949" y="541" width="12" height="31" rx="2" fill="#3666b4" stroke="none" stroke-width="1.5"/>
+  <rect x="964" y="541" width="12" height="31" rx="2" fill="#d0dff6" stroke="none" stroke-width="1.5"/>
+  <rect x="979" y="541" width="12" height="31" rx="2" fill="#7ea1d4" stroke="none" stroke-width="1.5"/>
+  <rect x="994" y="541" width="12" height="31" rx="2" fill="#acc5ee" stroke="none" stroke-width="1.5"/>
+  <rect x="1009" y="541" width="12" height="31" rx="2" fill="#3666b4" stroke="none" stroke-width="1.5"/>
+  <rect x="1024" y="541" width="12" height="31" rx="2" fill="#d0dff6" stroke="none" stroke-width="1.5"/>
+  <rect x="1039" y="541" width="12" height="31" rx="2" fill="#7ea1d4" stroke="none" stroke-width="1.5"/>
+  <rect x="1054" y="541" width="12" height="31" rx="2" fill="#acc5ee" stroke="none" stroke-width="1.5"/>
+  <text x="1086" y="565" font-size="20" class="b" text-anchor="start">× 164</text>
+  <circle cx="46" cy="637" r="18" fill="#132f46"/>
+  <text x="46" y="643" font-size="18" class="white b" text-anchor="middle">3</text>
+  <text x="78" y="644" font-size="22" class="b" text-anchor="start">Модели</text>
+  <path d="M211 587V671" stroke="#546d88" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <path d="M534 587V671" stroke="#546d88" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <path d="M1021 587V622H673V671" stroke="#546d88" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <circle cx="1021" cy="622" r="4" fill="#546d88"/>
+  <path d="M1021 622V671" stroke="#546d88" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <text x="300" y="642" font-size="19" class="muted" text-anchor="middle">отбор сумм</text>
+  <text x="849" y="653" font-size="18" class="muted" text-anchor="middle">164 признака</text>
+  <rect x="28" y="675" width="366" height="136" rx="16" fill="#dff6f0" stroke="none" stroke-width="1.5"/>
+  <path d="M50 714 L101 714" fill="none" stroke="#007862" stroke-width="1.3"/>
+  <path d="M50 714 L101 737" fill="none" stroke="#007862" stroke-width="1.3"/>
+  <path d="M50 714 L101 760" fill="none" stroke="#007862" stroke-width="1.3"/>
+  <path d="M50 737 L101 714" fill="none" stroke="#007862" stroke-width="1.3"/>
+  <path d="M50 737 L101 737" fill="none" stroke="#007862" stroke-width="1.3"/>
+  <path d="M50 737 L101 760" fill="none" stroke="#007862" stroke-width="1.3"/>
+  <path d="M50 760 L101 714" fill="none" stroke="#007862" stroke-width="1.3"/>
+  <path d="M50 760 L101 737" fill="none" stroke="#007862" stroke-width="1.3"/>
+  <path d="M50 760 L101 760" fill="none" stroke="#007862" stroke-width="1.3"/>
+  <circle cx="50" cy="714" r="5" fill="#007862"/>
+  <circle cx="50" cy="737" r="5" fill="#007862"/>
+  <circle cx="50" cy="760" r="5" fill="#007862"/>
+  <circle cx="101" cy="714" r="5" fill="#007862"/>
+  <circle cx="101" cy="737" r="5" fill="#007862"/>
+  <circle cx="101" cy="760" r="5" fill="#007862"/>
+  <text x="127" y="718" font-size="24" class="b" text-anchor="start">RuBERT-tiny2</text>
+  <text x="127" y="748" font-size="21" class="muted" text-anchor="start">контекст реплик</text>
+  <text x="127" y="786" font-size="19" class="muted" text-anchor="start">≥ 0,02 или топ-1</text>
+  <rect x="28" y="675" width="366" height="7" rx="4" fill="#007862" stroke="none" stroke-width="1.5"/>
+  <path d="M211 811V845" stroke="#546d88" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <rect x="417" y="675" width="366" height="136" rx="16" fill="#e9f2ff" stroke="none" stroke-width="1.5"/>
+  <path d="M462 718v11h-15v12m15 -12h15v12m0 1v10h-9v10m9 -10h9v10" stroke="#2153ae" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="462" cy="718" r="4.7" fill="#2153ae"/>
+  <circle cx="447" cy="741" r="4.7" fill="#2153ae"/>
+  <circle cx="477" cy="741" r="4.7" fill="#2153ae"/>
+  <circle cx="468" cy="762" r="4.7" fill="#2153ae"/>
+  <circle cx="486" cy="762" r="4.7" fill="#2153ae"/>
+  <text x="516" y="718" font-size="24" class="b" text-anchor="start">Градиентный</text>
+  <text x="516" y="748" font-size="24" class="b" text-anchor="start">бустинг</text>
+  <text x="516" y="786" font-size="19" class="muted" text-anchor="start">164 + оценка текста</text>
+  <rect x="417" y="675" width="366" height="7" rx="4" fill="#2153ae" stroke="none" stroke-width="1.5"/>
+  <path d="M600 811V845" stroke="#546d88" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <rect x="806" y="675" width="366" height="136" rx="16" fill="#f1ebff" stroke="none" stroke-width="1.5"/>
+  <circle cx="829" cy="717" r="4" fill="#7045b5"/>
+  <rect x="841" y="712" width="43" height="10" rx="3" fill="#7045b5" stroke="none" stroke-width="1.5"/>
+  <circle cx="829" cy="735" r="4" fill="#7045b5"/>
+  <rect x="841" y="730" width="31" height="10" rx="3" fill="#7045b5" stroke="none" stroke-width="1.5"/>
+  <circle cx="829" cy="753" r="4" fill="#7045b5"/>
+  <rect x="841" y="748" width="19" height="10" rx="3" fill="#7045b5" stroke="none" stroke-width="1.5"/>
+  <text x="905" y="718" font-size="24" class="b" text-anchor="start">CatBoost</text>
+  <text x="905" y="748" font-size="21" class="muted" text-anchor="start">QuerySoftMax</text>
+  <text x="905" y="786" font-size="19" class="muted" text-anchor="start">164 + сравнения +</text>
+  <rect x="1080" y="762" width="30" height="32" rx="9" fill="#2153ae" stroke="none" stroke-width="1.5"/>
+  <text x="1095" y="784.46" font-size="19" class="white b" text-anchor="middle">A</text>
+  <rect x="1116" y="762" width="30" height="32" rx="9" fill="#2153ae" stroke="none" stroke-width="1.5"/>
+  <text x="1131" y="784.46" font-size="19" class="white b" text-anchor="middle">B</text>
+  <rect x="806" y="675" width="366" height="7" rx="4" fill="#7045b5" stroke="none" stroke-width="1.5"/>
+  <path d="M989 811V845" stroke="#546d88" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <rect x="28" y="849" width="1144" height="213" rx="15" fill="#fff" stroke="#c7d7e5" stroke-width="1.5"/>
+  <circle cx="46" cy="884" r="18" fill="#132f46"/>
+  <text x="46" y="890" font-size="18" class="white b" text-anchor="middle">4</text>
+  <text x="78" y="891" font-size="22" class="b" text-anchor="start">Веса по категориям</text>
+  <rect x="445" y="874" width="18" height="18" rx="4" fill="#2153ae" stroke="none" stroke-width="1.5"/>
+  <text x="474" y="891" font-size="20" class="b" text-anchor="start">Бустинг</text>
+  <rect x="667" y="874" width="18" height="18" rx="4" fill="#007862" stroke="none" stroke-width="1.5"/>
+  <text x="696" y="891" font-size="20" class="b" text-anchor="start">RuBERT</text>
+  <rect x="913" y="874" width="18" height="18" rx="4" fill="#7045b5" stroke="none" stroke-width="1.5"/>
+  <text x="942" y="891" font-size="20" class="b" text-anchor="start">CatBoost</text>
+  <text x="77" y="934" font-size="21" class="b" text-anchor="start">Товары</text>
+  <rect x="285" y="912" width="277.54999999999995" height="29" rx="0" fill="#2153ae" stroke="none" stroke-width="1.5"/>
+  <text x="423.775" y="933" font-size="19" class="white b" text-anchor="middle">32,5%</text>
+  <rect x="562.55" y="912" width="298.9" height="29" rx="0" fill="#007862" stroke="none" stroke-width="1.5"/>
+  <text x="712" y="933" font-size="19" class="white b" text-anchor="middle">35%</text>
+  <rect x="861.4499999999999" y="912" width="277.54999999999995" height="29" rx="0" fill="#7045b5" stroke="none" stroke-width="1.5"/>
+  <text x="1000.2249999999999" y="933" font-size="19" class="white b" text-anchor="middle">32,5%</text>
+  <text x="77" y="970" font-size="21" class="b" text-anchor="start">Транспорт</text>
+  <rect x="285" y="948" width="555.0999999999999" height="29" rx="0" fill="#2153ae" stroke="none" stroke-width="1.5"/>
+  <text x="562.55" y="969" font-size="19" class="white b" text-anchor="middle">65%</text>
+  <rect x="840.0999999999999" y="948" width="298.9" height="29" rx="0" fill="#007862" stroke="none" stroke-width="1.5"/>
+  <text x="989.55" y="969" font-size="19" class="white b" text-anchor="middle">35%</text>
+  <text x="77" y="1006" font-size="21" class="b" text-anchor="start">Недвижимость</text>
+  <rect x="285" y="984" width="853.9999999999999" height="29" rx="0" fill="#2153ae" stroke="none" stroke-width="1.5"/>
+  <text x="712" y="1005" font-size="19" class="white b" text-anchor="middle">100%</text>
+  <text x="77" y="1042" font-size="21" class="b" text-anchor="start">Услуги</text>
+  <rect x="285" y="1020" width="853.9999999999999" height="29" rx="0" fill="#2153ae" stroke="none" stroke-width="1.5"/>
+  <text x="712" y="1041" font-size="19" class="white b" text-anchor="middle">100%</text>
+  <path d="M600 1062V1093" stroke="#546d88" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <rect x="310" y="1097" width="580" height="59" rx="13" fill="#132f46" stroke="none" stroke-width="1.5"/>
+  <text x="600" y="1135" font-size="23" class="white b" text-anchor="middle">Лучшая оценка ≥ 0,40  →  цена, иначе NONE</text>
+  <circle cx="46" cy="1124" r="18" fill="#132f46"/>
+  <text x="46" y="1130" font-size="18" class="white b" text-anchor="middle">5</text>
+  <text x="78" y="1131" font-size="22" class="b" text-anchor="start">Проверки</text>
+  <path d="M600 1156V1183H200V1204" stroke="#546d88" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <rect x="40" y="1208" width="329" height="66" rx="11" fill="#fff" stroke="#bdcddd" stroke-width="1.5"/>
+  <text x="205" y="1236" font-size="21" class="b" text-anchor="middle">Спорные цены</text>
+  <text x="205" y="1260" font-size="19" class="muted" text-anchor="middle">ИИ-агенты</text>
+  <path d="M369 1241H425" stroke="#546d88" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <rect x="429" y="1208" width="329" height="66" rx="11" fill="#fff" stroke="#bdcddd" stroke-width="1.5"/>
+  <text x="594" y="1236" font-size="21" class="b" text-anchor="middle">Пропуски</text>
+  <text x="594" y="1260" font-size="19" class="muted" text-anchor="middle">RuBERT + поиск</text>
+  <path d="M758 1241H814" stroke="#546d88" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <rect x="818" y="1208" width="329" height="66" rx="11" fill="#fff" stroke="#bdcddd" stroke-width="1.5"/>
+  <text x="983" y="1236" font-size="21" class="b" text-anchor="middle">Все ответы</text>
+  <text x="983" y="1260" font-size="19" class="muted" text-anchor="middle">цитата и ID</text>
+  <path d="M983 1274V1294H600V1310" stroke="#546d88" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <rect x="267" y="1313" width="666" height="40" rx="11" fill="#132f46" stroke="none" stroke-width="1.5"/>
+  <text x="600" y="1341" font-size="22" class="white b" text-anchor="middle">answer.csv    ·    3 349 диалогов    ·    Macro F1  0,93048</text>
+</svg>
