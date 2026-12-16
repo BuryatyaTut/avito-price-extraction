@@ -1,0 +1,14 @@
+# Historical CPU pipeline. CPython 3.12.2. Cloud reproduction only.
+torch==2.3.1
+numpy==1.26.4
+scipy==1.14.0
+transformers==4.42.3
+scikit-learn==1.5.0
+pandas==2.2.2
+catboost==1.2.8
+tokenizers==0.19.1
+safetensors==0.4.3
+threadpoolctl==3.5.0
+huggingface-hub==0.23.4
+regex==2024.5.15
+tqdm==4.66.4
